@@ -22,7 +22,7 @@ function ManagerDashboard({ user, onLogout }) {
     const fetchLeaves = async () => {
         try {
             const response = await axios.get(
-                'http://https://staffsync-23t6.onrender.com/api/leave/manager/all',
+                'https://staffsync-23t6.onrender.com/api/leave/manager/all',
                 {
                     headers: {
                         Authorization: `Bearer ${getToken()}`

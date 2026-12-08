@@ -44,7 +44,7 @@ function HRDashboard({ user, onLogout }) {
     const fetchEmployees = async () => {
         try {
             const response = await axios.get(
-                'http://https://staffsync-23t6.onrender.com/api/hr/employees',
+                'https://staffsync-23t6.onrender.com/api/hr/employees',
                 {
                     headers: {
                         Authorization: `Bearer ${getToken()}`
@@ -95,7 +95,7 @@ function HRDashboard({ user, onLogout }) {
 
         try {
             const response = await axios.put(
-                `http://https://staffsync-23t6.onrender.com/api/hr/employees/${editingEmployeeId}`,
+                `https://staffsync-23t6.onrender.com/api/hr/employees/${editingEmployeeId}`,
                 employeeForm,
                 {
                     headers: {
@@ -127,7 +127,7 @@ function HRDashboard({ user, onLogout }) {
     const fetchLeaves = async () => {
         try {
             const response = await axios.get(
-                'http://https://staffsync-23t6.onrender.com/api/hr/leaves',
+                'https://staffsync-23t6.onrender.com/api/hr/leaves',
                 {
                     headers: {
                         Authorization: `Bearer ${getToken()}`
@@ -144,7 +144,7 @@ function HRDashboard({ user, onLogout }) {
     const fetchAttendance = async () => {
         try {
             const response = await axios.get(
-                'http://https://staffsync-23t6.onrender.com/api/attendance/all',
+                'https://staffsync-23t6.onrender.com/api/attendance/all',
                 {
                     headers: {
                         Authorization: `Bearer ${getToken()}`
@@ -164,7 +164,7 @@ function HRDashboard({ user, onLogout }) {
     const fetchAnnouncements = async () => {
         try {
             const response = await axios.get(
-                'http://https://staffsync-23t6.onrender.com/api/announcements',
+                'https://staffsync-23t6.onrender.com/api/announcements',
                 {
                     headers: {
                         Authorization: `Bearer ${getToken()}`
@@ -191,7 +191,7 @@ function HRDashboard({ user, onLogout }) {
 
             if (editingAnnouncementId) {
                 response = await axios.put(
-                    `http://https://staffsync-23t6.onrender.com/api/announcements/${editingAnnouncementId}`,
+                    `https://staffsync-23t6.onrender.com/api/announcements/${editingAnnouncementId}`,
                     announcementData,
                     {
                         headers: {
@@ -201,7 +201,7 @@ function HRDashboard({ user, onLogout }) {
                 )
             } else {
                 response = await axios.post(
-                    'http://https://staffsync-23t6.onrender.com/api/announcements',
+                    'https://staffsync-23t6.onrender.com/api/announcements',
                     announcementData,
                     {
                         headers: {
@@ -253,7 +253,7 @@ function HRDashboard({ user, onLogout }) {
 
         try {
             const response = await axios.delete(
-                `http://https://staffsync-23t6.onrender.com/api/announcements/${id}`,
+                `https://staffsync-23t6.onrender.com/api/announcements/${id}`,
                 {
                     headers: {
                         Authorization: `Bearer ${getToken()}`
@@ -280,7 +280,7 @@ function HRDashboard({ user, onLogout }) {
     const updateLeaveStatus = async (leaveId, status) => {
         try {
             const response = await axios.patch(
-                `http://https://staffsync-23t6.onrender.com/api/hr/leaves/${leaveId}`,
+                `https://staffsync-23t6.onrender.com/api/hr/leaves/${leaveId}`,
                 { status },
                 {
                     headers: {

@@ -30,7 +30,7 @@ function EmployeeDashboard({ user, onLogout }) {
   const fetchProfile = async () => {
     try {
       const response = await axios.get(
-        'http://https://staffsync-23t6.onrender.com/api/profile/my',
+        'https://staffsync-23t6.onrender.com/api/profile/my',
         {
           headers: { Authorization: `Bearer ${token}` }
         }
@@ -46,7 +46,7 @@ function EmployeeDashboard({ user, onLogout }) {
 
     try {
       const response = await axios.put(
-        'http://https://staffsync-23t6.onrender.com/api/profile/my',
+        'https://staffsync-23t6.onrender.com/api/profile/my',
         {
           name: profile.name,
           email: profile.email,
@@ -71,7 +71,7 @@ function EmployeeDashboard({ user, onLogout }) {
   const fetchAttendance = async () => {
     try {
       const response = await axios.get(
-        'http://https://staffsync-23t6.onrender.com/api/attendance/my',
+        'https://staffsync-23t6.onrender.com/api/attendance/my',
         {
           headers: { Authorization: `Bearer ${token}` }
         }
@@ -85,7 +85,7 @@ function EmployeeDashboard({ user, onLogout }) {
   const fetchLeaves = async () => {
     try {
       const response = await axios.get(
-        'http://https://staffsync-23t6.onrender.com/api/leave/my',
+        'https://staffsync-23t6.onrender.com/api/leave/my',
         {
           headers: { Authorization: `Bearer ${token}` }
         }
@@ -99,7 +99,7 @@ function EmployeeDashboard({ user, onLogout }) {
   const fetchTrainings = async () => {
     try {
       const response = await axios.get(
-        'http://https://staffsync-23t6.onrender.com/api/training',
+        'https://staffsync-23t6.onrender.com/api/training',
         {
           headers: { Authorization: `Bearer ${token}` }
         }
@@ -113,7 +113,7 @@ function EmployeeDashboard({ user, onLogout }) {
   const fetchAnnouncements = async () => {
     try {
       const response = await axios.get(
-        'http://https://staffsync-23t6.onrender.com/api/announcements',
+        'https://staffsync-23t6.onrender.com/api/announcements',
         {
           headers: { Authorization: `Bearer ${token}` }
         }
@@ -134,7 +134,7 @@ function EmployeeDashboard({ user, onLogout }) {
 
     try {
       const response = await axios.post(
-        'http://https://staffsync-23t6.onrender.com/api/leave',
+        'https://staffsync-23t6.onrender.com/api/leave',
         { startDate, endDate, reason },
         {
           headers: { Authorization: `Bearer ${token}` }
@@ -164,7 +164,7 @@ function EmployeeDashboard({ user, onLogout }) {
   const markAttendance = async () => {
     try {
       const response = await axios.post(
-        'http://https://staffsync-23t6.onrender.com/api/attendance/checkin',
+        'https://staffsync-23t6.onrender.com/api/attendance/checkin',
         {},
         {
           headers: { Authorization: `Bearer ${token}` }
