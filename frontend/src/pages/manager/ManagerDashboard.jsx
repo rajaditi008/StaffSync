@@ -41,7 +41,7 @@ function ManagerDashboard({ user, onLogout }) {
     const fetchTrainings = async () => {
         try {
             const response = await axios.get(
-                'http://https://staffsync-23t6.onrender.com/api/training',
+                'https://staffsync-23t6.onrender.com/api/training',
                 {
                     headers: {
                         Authorization: `Bearer ${getToken()}`
@@ -60,7 +60,7 @@ function ManagerDashboard({ user, onLogout }) {
     const fetchAnnouncements = async () => {
         try {
             const response = await axios.get(
-                'http://https://staffsync-23t6.onrender.com/api/announcements',
+                'https://staffsync-23t6.onrender.com/api/announcements',
                 {
                     headers: {
                         Authorization: `Bearer ${getToken()}`
