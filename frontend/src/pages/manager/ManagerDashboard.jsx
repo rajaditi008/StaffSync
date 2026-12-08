@@ -22,7 +22,7 @@ function ManagerDashboard({ user, onLogout }) {
     const fetchLeaves = async () => {
         try {
             const response = await axios.get(
-                'http://localhost:5000/api/leave/manager/all',
+                'http://https://staffsync-23t6.onrender.com/api/leave/manager/all',
                 {
                     headers: {
                         Authorization: `Bearer ${getToken()}`
@@ -41,7 +41,7 @@ function ManagerDashboard({ user, onLogout }) {
     const fetchTrainings = async () => {
         try {
             const response = await axios.get(
-                'http://localhost:5000/api/training',
+                'http://https://staffsync-23t6.onrender.com/api/training',
                 {
                     headers: {
                         Authorization: `Bearer ${getToken()}`
@@ -60,7 +60,7 @@ function ManagerDashboard({ user, onLogout }) {
     const fetchAnnouncements = async () => {
         try {
             const response = await axios.get(
-                'http://localhost:5000/api/announcements',
+                'http://https://staffsync-23t6.onrender.com/api/announcements',
                 {
                     headers: {
                         Authorization: `Bearer ${getToken()}`
@@ -92,7 +92,7 @@ function ManagerDashboard({ user, onLogout }) {
 
             if (editingId) {
                 response = await axios.put(
-                    `http://localhost:5000/api/training/${editingId}`,
+                    `http://https://staffsync-23t6.onrender.com/api/training/${editingId}`,
                     trainingData,
                     {
                         headers: {
@@ -102,7 +102,7 @@ function ManagerDashboard({ user, onLogout }) {
                 )
             } else {
                 response = await axios.post(
-                    'http://localhost:5000/api/training',
+                    'http://https://staffsync-23t6.onrender.com/api/training',
                     trainingData,
                     {
                         headers: {
@@ -163,7 +163,7 @@ function ManagerDashboard({ user, onLogout }) {
 
         try {
             const response = await axios.delete(
-                `http://localhost:5000/api/training/${id}`,
+                `http://https://staffsync-23t6.onrender.com/api/training/${id}`,
                 {
                     headers: {
                         Authorization: `Bearer ${getToken()}`

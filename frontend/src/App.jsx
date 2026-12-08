@@ -49,7 +49,7 @@ function App() {
             if (isRegister) {
 
                 const response = await axios.post(
-                    'http://localhost:5000/api/auth/register',
+                    'http://https://staffsync-23t6.onrender.com/api/auth/register',
                     {
                         name,
                         email,
@@ -69,7 +69,7 @@ function App() {
             } else {
 
                 const response = await axios.post(
-                    'http://localhost:5000/api/auth/login',
+                    'http://https://staffsync-23t6.onrender.com/api/auth/login',
                     {
                         email,
                         password
